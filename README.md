@@ -11,7 +11,7 @@ My operating style is simple: define the constraint, isolate the failure mode, r
 
 ## Current mission
 
-I am building a Big-Tech-ready portfolio around **LLMs in production**, with a focus on:
+I am building a tech-ready portfolio around **LLMs in production**, with a focus on:
 
 - **LLM application engineering**: prompting, generation, tokenization, evaluation, inference constraints
 - **RAG and enterprise knowledge systems**: ingestion, retrieval, ranking, answer quality, auditability
